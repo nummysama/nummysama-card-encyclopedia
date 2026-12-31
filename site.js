@@ -101,7 +101,7 @@ if(D||$('[data-z]')){
  const fit=()=>{if(!v||!v.open||!duo.length)return;const px=n=>parseFloat(n)||0,wide=matchMedia('(min-width:981px)').matches,n=duo.length,s=getComputedStyle(P.two),W=P.two.clientWidth-px(s.paddingLeft)-px(s.paddingRight)-10,pile=!wide&&n>1&&W<600&&duo.some(p=>p.w>p.h);P.two.classList.toggle('pile',pile);
   const w=pile||n<2?W:(W-px(s.columnGap))/2,h=wide?Math.min(800,innerHeight-32)-12-P.bar.offsetHeight-P.hint.offsetHeight-P.strip.offsetHeight-px(s.paddingTop)-px(s.paddingBottom)-34:Math.max(180,innerHeight*(pile?.42:.62));
   for(const p of duo){const k=Math.min(w/p.w,h/p.h,p.max||2.4);p.e.style.width=Math.round(p.w*k)+'px';p.e.style.height=Math.round(p.h*k)+'px'}};
- const blank=()=>{const e=np();e.style.display='block';return{w:360,h:250,max:1,e,f:el('figure',{},e,el('figcaption',{},'Front'))}};
+ const blank=()=>{const e=np(),q=P.tile&&$('.np.sq',P.tile);if(q)e.className='np sq';e.style.display='block';return{w:q?300:360,h:q?300:250,max:1,e,f:el('figure',{},e,el('figcaption',{},'Front'))}};
  /* the small picture from the page stands in until the big one is here */
  const shot=(p,on,say)=>{const[l,src,w,h]=p,e=el('img',{alt:l+' of '+card.t,draggable:'false'}),b=el('button',{type:'button','aria-label':l+'. '+say,onclick:()=>{if(slid)slid=false;else on()}},e),t=l==='Front'&&P.tile&&$('img',P.tile),o={w,h,e,p};if(t&&t.complete&&t.naturalWidth)e.style.background='url("'+(t.currentSrc||t.src)+'") center/100% 100%';
   e.onload=()=>{if(duo[0]===o)ahead()};e.onerror=()=>{const g=el('span',{class:'gone'},'This photo didn’t load. Try refreshing the page.');b.replaceWith(g);o.e=g;fit()};e.src=UP+src;o.f=el('figure',{},b,el('figcaption',{},l));return o};
