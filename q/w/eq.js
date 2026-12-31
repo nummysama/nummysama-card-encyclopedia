@@ -1,1 +1,1 @@
-QW("eq",{"equality":"5nk","equals":"15tp","equation":"10f1","equipment":"h4j.60.ec.z.f3.8v.2gj.2ym.1h.rf.z.3eh.n29.5g3.6ij","equipped":"1j8j.wp"})
+QW("eq",{"equality":"5w1","equals":"17vh","equation":"12al","equipment":"hnr.60.ec.z.f3.8v.2kg.32a.1h.rf.z.3eh.p15.5g3.6lg","equipped":"1ly8.wp"})

@@ -1,1 +1,1 @@
-QW("dw",{"dwadge":"noj.v1z.18.5m","dwarf":"11ak","dwarfs":"6ly.ar.r.2s","dwarves":"1p1e","dwells":"1r0d"})
+QW("dw",{"dwadge":"ofc.x0v.18.5m","dwarf":"1364","dwarfs":"756.ar.r.2s","dwarves":"1rr3","dwells":"1tsz"})

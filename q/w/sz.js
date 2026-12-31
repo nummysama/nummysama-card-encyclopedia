@@ -1,1 +1,1 @@
-QW("sz",{"sz001":"rsw-3","sz002":"rsz-6","sz003":"rt5-9","szayelaporro":"24q.2c.x.62.7.13"})
+QW("sz",{"sz001":"sjp-3","sz002":"sjs-6","sz003":"sjy-9","szayelaporro":"28p.2c.x.62.7.13"})

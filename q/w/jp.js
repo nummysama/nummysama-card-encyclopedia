@@ -1,1 +1,1 @@
-QW("jp",{"jp":"517.j.g-4.o.j","jpb":"c3x.9-3","jpbc1":"c3y-3","jpbc2":"c49-4","jpbc3":"c4d-3","jpbc4":"c4g-4","jpbc5":"c5k-3","jpj":"c4k-3"})
+QW("jp",{"jp":"59o.j.g-4.o.j","jpb":"cn5.9-3","jpbc1":"cn6-3","jpbc2":"cnh-4","jpbc3":"cnl-3","jpbc4":"cno-4","jpbc5":"cos-3","jpj":"cns-3"})

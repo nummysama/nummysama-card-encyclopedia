@@ -1,1 +1,1 @@
-QW("oy",{"oya":"44.1i.2b.111r.upj","oyaji":"l8w.4.v-3.m-2.8.h-3.s-2.b","oyajitchi":"1onw.q","oyako":"y6v.ygx","oyama":"1bfw.bhi","oyanagi":"w0e","oyari":"1m1a","oyayubi":"1bfx","oyobi":"1td7-2"})
+QW("oy",{"oya":"63.1i.2b.12vc.vpa","oyaji":"lw1.4.v-3.m-2.8.h-3.s-2.b","oyajitchi":"1rdl.q","oyakata":"61u","oyako":"102f.zgo","oyama":"1e2f.bko","oyanagi":"x6w.gj","oyari":"1oqz","oyayubi":"1e2g","oyobi":"1w8i-2"})

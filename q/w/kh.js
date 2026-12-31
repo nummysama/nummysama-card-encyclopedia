@@ -1,1 +1,1 @@
-QW("kh",{"kh":"hpa","khaki":"1dzx","khakis":"1dy5","khamen":"xvc","khan":"ldv-4.ah4.aq.lxg-3","khnum":"vw2.24","khushrenada":"oix.6.ng.1d.39.t4.8.p.rp.76.k1","khyber":"ofl"})
+QW("kh",{"kh":"i8i","khaki":"1gmg","khakis":"1gko","khamen":"zqw","khan":"m10-4.b0h.aq.ngn-3","khnum":"x2k.24.h1","khushrenada":"p9q.6.ng.1d.39.t4.8.p.rp.76.k1.ob","khyber":"p6e"})

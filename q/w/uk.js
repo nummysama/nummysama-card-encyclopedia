@@ -1,1 +1,1 @@
-QW("uk",{"uki":"1w73","ukita":"5gd.7.1g1d","ukitake":"22p.1w.2b.j.1l.1l.q.1q.n.9u","ukon":"142i.1rr.1ru.3","ukyo":"1ei2.1k-2.t.8.12.19.5.c","ukyos":"1ei8"})
+QW("uk",{"ukai":"tr6","uki":"1z2e","ukita":"5ou.7.1iil","ukitake":"26o.1w.2b.j.1l.1l.q.1q.n.9u.3f","ukon":"164a.1rr.1ru.3","ukyo":"1h7r.1k-2.t.8.12.19.5.c","ukyos":"1h7x"})

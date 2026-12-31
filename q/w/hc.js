@@ -1,1 +1,1 @@
-QW("hc",{"hc":"r21","hcp1":"cd4.ei.9m","hcp10":"cs0","hcp12":"cs1","hcp2":"cd5.db.17.9m","hcp3":"cd6.db.17.9m","hcp4":"cd7.db","hcp5":"cd8.db.as","hcp6":"crp.9n","hcp7":"cd9.o4","hcp8":"cda.eg","hcp9":"crr.9n"})
+QW("hc",{"hc":"rsu","hcp1":"cwc.ei.9m","hcp10":"db8","hcp12":"db9","hcp2":"cwd.db.17.9m","hcp3":"cwe.db.17.9m","hcp4":"cwf.db","hcp5":"cwg.db.as","hcp6":"dax.9n","hcp7":"cwh.o4","hcp8":"cwi.eg","hcp9":"daz.9n"})

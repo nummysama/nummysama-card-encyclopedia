@@ -1,1 +1,1 @@
-QW("ih",{"ihara":"5bz"})
+QW("ih",{"ihara":"5kg"})

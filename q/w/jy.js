@@ -1,1 +1,1 @@
-QW("jy",{"jyagamon":"62v","jyglas":"1q09","jynx":"1bv7-2.59.5d.ma","jyunoids":"1oix","jyureimon":"68i","jyuto":"ubu.c"})
+QW("jy",{"jyagamon":"6m3","jyglas":"1ssv","jynx":"1ehq-2.59.5d.ma","jyunoids":"1r8m","jyureimon":"6rq","jyuto":"vic.c"})

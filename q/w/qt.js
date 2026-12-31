@@ -1,1 +1,1 @@
-QW("qt",{"qtaro":"vvf.r49","qtarokujo":"vvf"})
+QW("qt",{"qtaro":"x1x.sng","qtarokujo":"x1x"})

@@ -1,1 +1,1 @@
-QW("jm",{"jm":"ndi","jma0530":"qv3","jmak1":"1164-16","jmario1":"1nt0-16","jmario2":"1nru-16","jmario3":"1nu6-16","jmf1336r":"r1g"})
+QW("jm",{"jm":"o4b","jma0530":"rlw","jmak1":"131o-16","jmario1":"1qip-16","jmario2":"1qhj-16","jmario3":"1qjv-16","jmf1336r":"rs9"})

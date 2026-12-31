@@ -1,1 +1,1 @@
-QW("mz",{"mz1":"q1k","mz2":"q1l","mz3":"q1m","mz4":"q1n","mz5":"q1o","mz6":"q1p","mzb01":"1sx5-1i","mzb02":"1syn-1i"})
+QW("mz",{"mz1":"qsd","mz2":"qse","mz3":"qsf","mz4":"qsg","mz5":"qsh","mz6":"qsi","mzb01":"1vsg-1i","mzb02":"1vty-1i"})

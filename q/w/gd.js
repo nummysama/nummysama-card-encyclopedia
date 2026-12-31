@@ -1,1 +1,1 @@
-QW("gd",{"gd5th":"c4p-2","gdb":"c4r","gdds":"c4s","gdpb":"c4t-5.q-3","gdpbc1":"c4y-2","gdpbc2":"c50","gdpbc3":"c51-4","gdpbc4":"c55-6","gdpbc5":"c5q-4","gdpbc6":"c5u","gdpj":"c5b-4.h-3","gdpm":"c5f-2","gdse":"c5i","gdse2":"c5h","gdse5":"c5y-4","gdsg":"c5j","gdst":"wcl-3"})
+QW("gd",{"gd5th":"cnx-2","gdb":"cnz","gdds":"co0","gdpb":"co1-5.q-3","gdpbc1":"co6-2","gdpbc2":"co8","gdpbc3":"co9-4","gdpbc4":"cod-6","gdpbc5":"coy-4","gdpbc6":"cp2","gdpj":"coj-4.h-3","gdpm":"con-2","gdse":"coq","gdse2":"cop","gdse5":"cp6-4","gdsg":"cor","gdst":"xj3-3"})

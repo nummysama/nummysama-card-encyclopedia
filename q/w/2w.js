@@ -1,1 +1,1 @@
-QW("2w",{"2wins":"1ozl"})
+QW("2w",{"2wings":"55","2wins":"1rpa"})

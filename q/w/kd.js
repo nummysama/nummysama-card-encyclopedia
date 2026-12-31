@@ -1,1 +1,1 @@
-QW("kd",{"kdd":"1p1s-3.798-2","kddi":"1u45"})
+QW("kd",{"kdd":"1rrh-3.7eu-2","kddi":"1wzg"})
