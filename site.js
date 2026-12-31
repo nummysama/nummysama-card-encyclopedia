@@ -41,9 +41,16 @@ const D=(()=>{const s=$('#cd');if(!s)return null;const d=JSON.parse(s.textConten
 CE.D=D;const idOf=a=>decodeURIComponent((a.getAttribute('href')||'').slice(1));
 const tiles=()=>$$('a.t[href^="#"],.rest a[href^="#"]',main).filter(a=>D&&D.by[idOf(a)]&&!a.closest('[hidden]'));
 
-/* the yellow bar: find on this page, one kind only, size of the photos */
-const f=$('#f'),g=$('#g'),z=$('#z'),nn=$('#nn');
-if(z){const set=v=>{document.documentElement.style.setProperty('--k',v);if(v>1.2&&D)for(const a of $$('a.t[href^="#"]',main)){const r=D.by[idOf(a)],i=$('img',a);if(r&&i&&r[6]&&r[6][0]&&!i.dataset.b){i.dataset.b=1;i.src=UP+r[6][0][1]}}};const v=keep.get('size');if(v&&[...z.options].some(o=>o.value===v)){z.value=v;set(+v)}z.addEventListener('change',()=>{keep.set('size',z.value);set(+z.value)})}
+/* the yellow bar: find on this page, one kind only, how many cards in a row, size of the photos */
+const f=$('#f'),g=$('#g'),y=$('#y'),z=$('#z'),nn=$('#nn');
+if(y||z){const R=document.documentElement;let w=0;
+ /* the list shows small copies. The real photo comes in when it's shown bigger than its copy */
+ const real=i=>{const a=i.closest('a.t'),r=a&&D&&D.by[idOf(a)],p=r&&r[6]&&r[6][0];if(!p||i.dataset.b)return;i.dataset.b=1;i.src=UP+p[1]};
+ const check=i=>{if(R.dataset.row&&i.naturalWidth&&i.clientWidth*Math.min(devicePixelRatio,1.5)>i.naturalWidth*1.15)real(i)};
+ const look=()=>{const n=y?y.value:'',k=z?+z.value:1;if(n){R.dataset.row=n;R.style.setProperty('--n',n)}else{delete R.dataset.row;R.style.removeProperty('--n')}R.style.setProperty('--k',k);if(n||k>1.2)$$('a.t[href^="#"] img',main).forEach(n?check:real)};
+ const back=()=>{for(const[s,k,d]of[[y,'row',''],[z,'size','1']])if(s){const v=keep.get(k);s.value=[...s.options].some(o=>o.value===v)?v:d}look()};
+ for(const[s,k]of[[y,'row'],[z,'size']])if(s)s.addEventListener('change',()=>{keep.set(k,s.value);look()});
+ back();main.addEventListener('load',e=>{if(e.target.tagName==='IMG')check(e.target)},true);addEventListener('resize',()=>{clearTimeout(w);w=setTimeout(look,200)});addEventListener('pageshow',e=>{if(e.persisted)back()})}
 if(f||g){let L=null;const items=()=>L||(L=$$('a.t,.rest li,.ls li,.bx>.b',main).map(e=>{const a=e.matches('a')?e:$('a',e),c=D&&a&&D.by[idOf(a)]?D.get(idOf(a)):null,x=c?[c.t,c.j,c.s,c.i,c.who&&c.who.join(' '),...c.d.filter(y=>typeof y[1]==='string'&&/^(Number|Rarity|Finish|Kind|Card type|Version|Look|Variant|Code|On the|Episode|Layer|Sofmap)/.test(y[0])).map(y=>y[1].replace(/\{\{(.+?)\|.+?\}\}/g,'$1'))].join(' '):'';return[e,norm(e.textContent+' '+x),a&&a.dataset.g||'']}));
  const run=()=>{const w=f?norm(f.value).split(' ').filter(Boolean):[],k=g?g.value:'';let n=0;for(const[e,t,h]of items()){const ok=(!k||h===k)&&w.every(x=>t.includes(x));e.hidden=!ok;n+=ok}for(const s of $$('[data-sec]',main))s.hidden=!$$('a.t,.rest li,.ls li,.bx>.b',s).some(e=>!e.hidden);if(nn){nn.hidden=!w.length&&!k;nn.textContent=n===1?'1 match':n.toLocaleString('en-US')+' matches'}};
  if(f)f.addEventListener('input',run);if(g)g.addEventListener('change',run);if((f&&f.value)||(g&&g.value))run()}
