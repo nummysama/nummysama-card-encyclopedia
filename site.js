@@ -39,7 +39,7 @@ for(const b of $$('[data-rnd]'))b.addEventListener('click',chance);
 const D=(()=>{const s=$('#cd');if(!s)return null;const d=JSON.parse(s.textContent),un=x=>typeof x==='number'?d.s[x]:Array.isArray(x)?x.map(un):x,by={};for(const r of d.l)by[r[0]]=r;return{by,
  get:id=>{const r=by[id];if(!r)return null;const g=(i,z)=>r[i]==null?z:r[i];return{i:r[0],t:r[1],j:g(2,''),s:g(3,''),w:g(4,''),h:un(g(5,'')),p:g(6,[]).map(p=>[un(p[0]),...p.slice(1)]),d:g(7,[]).map(un),n:g(8,[]).map(un),m:g(9,0)?un(r[9]):0,c:d.c[g(10,0)]||[],q:g(11,0),who:g(12,0),l:g(13,[]),f:g(14,'')}}}})();
 CE.D=D;const idOf=a=>decodeURIComponent((a.getAttribute('href')||'').slice(1));
-const tiles=()=>$$('a.t[href^="#"],.rest a[href^="#"]',main).filter(a=>D&&D.by[idOf(a)]&&!a.closest('[hidden]'));
+const tiles=()=>$$('a.t[href^="#"]',main).filter(a=>D&&D.by[idOf(a)]&&!a.closest('[hidden]'));
 
 /* the yellow bar: find on this page, one kind only, how many cards in a row, size of the photos */
 const f=$('#f'),g=$('#g'),y=$('#y'),z=$('#z'),nn=$('#nn');
@@ -51,8 +51,8 @@ if(y||z){const R=document.documentElement;let w=0;
  const back=()=>{for(const[s,k,d]of[[y,'row',''],[z,'size','1']])if(s){const v=keep.get(k);s.value=[...s.options].some(o=>o.value===v)?v:d}look()};
  for(const[s,k]of[[y,'row'],[z,'size']])if(s)s.addEventListener('change',()=>{keep.set(k,s.value);look()});
  back();main.addEventListener('load',e=>{if(e.target.tagName==='IMG')check(e.target)},true);addEventListener('resize',()=>{clearTimeout(w);w=setTimeout(look,200)});addEventListener('pageshow',e=>{if(e.persisted)back()})}
-if(f||g){let L=null;const items=()=>L||(L=$$('a.t,.rest li,.ls li,.bx>.b',main).map(e=>{const a=e.matches('a')?e:$('a',e),c=D&&a&&D.by[idOf(a)]?D.get(idOf(a)):null,x=c?[c.t,c.j,c.s,c.i,c.who&&c.who.join(' '),...c.d.filter(y=>typeof y[1]==='string'&&/^(Number|Rarity|Finish|Kind|Card type|Version|Look|Variant|Code|On the|Episode|Layer|Sofmap)/.test(y[0])).map(y=>y[1].replace(/\{\{(.+?)\|.+?\}\}/g,'$1'))].join(' '):'';return[e,norm(e.textContent+' '+x),a&&a.dataset.g||'']}));
- const run=()=>{const w=f?norm(f.value).split(' ').filter(Boolean):[],k=g?g.value:'';let n=0;for(const[e,t,h]of items()){const ok=(!k||h===k)&&w.every(x=>t.includes(x));e.hidden=!ok;n+=ok}for(const s of $$('[data-sec]',main))s.hidden=!$$('a.t,.rest li,.ls li,.bx>.b',s).some(e=>!e.hidden);if(nn){nn.hidden=!w.length&&!k;nn.textContent=n===1?'1 match':n.toLocaleString('en-US')+' matches'}};
+if(f||g){let L=null;const items=()=>L||(L=$$('a.t,.ls li,.bx>.b',main).map(e=>{const a=e.matches('a')?e:$('a',e),c=D&&a&&D.by[idOf(a)]?D.get(idOf(a)):null,x=c?[c.t,c.j,c.s,c.i,c.who&&c.who.join(' '),...c.d.filter(y=>typeof y[1]==='string'&&/^(Number|Rarity|Finish|Kind|Card type|Version|Look|Variant|Code|On the|Episode|Layer|Sofmap)/.test(y[0])).map(y=>y[1].replace(/\{\{(.+?)\|.+?\}\}/g,'$1'))].join(' '):'';return[e,norm(e.textContent+' '+x),a&&a.dataset.g||'']}));
+ const run=()=>{const w=f?norm(f.value).split(' ').filter(Boolean):[],k=g?g.value:'';let n=0;for(const[e,t,h]of items()){const ok=(!k||h===k)&&w.every(x=>t.includes(x));e.hidden=!ok;n+=ok}for(const s of $$('[data-sec]',main))s.hidden=!$$('a.t,.ls li,.bx>.b',s).some(e=>!e.hidden);if(nn){nn.hidden=!w.length&&!k;nn.textContent=n===1?'1 match':n.toLocaleString('en-US')+' matches'}};
  if(f)f.addEventListener('input',run);if(g)g.addEventListener('change',run);if((f&&f.value)||(g&&g.value))run()}
 
 /* ---- the card window: front and back next to each other, a click turns the card in 3D ---- */
@@ -119,7 +119,7 @@ if(D||$('[data-z]')){
  const close=()=>{if(history.state&&history.state.v)history.back();else{history.replaceState(null,'',location.pathname+location.search);hide()}};
  /* k is the side that was clicked. If the 3D viewer can't load, the photo opens flat */
  const turn3=k=>{const c=card,f=c.p.find(isF),b=c.p.find(isB);load('card-viewer.js').then(()=>{if(card!==c||!v.open)return;const[,,w,h]=f,r=/^PP\d/.test(c.i)?0:5*Math.min(w,h);openCardViewer({front:UP+f[1],back:b?UP+b[1]:'',backLabel:b?b[0]:'',side:k,title:c.t,record:{i:c.i,f:c.f,fi:c.f},finishLabel:c.f,corner:(r/w).toFixed(2)+'% / '+(r/h).toFixed(2)+'%'})}).catch(()=>zoom(c.p,c.p.indexOf(k?b:f)))};
- main.addEventListener('click',e=>{const a=e.target.closest('a.t[href^="#"],.rest a[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;const id=idOf(a);if(!D.by[id])return;e.preventDefault();history.pushState({v:1},'','#'+encodeURIComponent(id));show(id)});
+ main.addEventListener('click',e=>{const a=e.target.closest('a.t[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;const id=idOf(a);if(!D.by[id])return;e.preventDefault();history.pushState({v:1},'','#'+encodeURIComponent(id));show(id)});
  const anyone=()=>{const l=Object.keys(D.by).filter(i=>{const p=D.get(i).p[0];return p&&isF(p)});return l[Math.floor(Math.random()*l.length)]};
  const sync=()=>{let id=decodeURIComponent(location.hash.slice(1));if(id==='random'&&(id=anyone())){luck=true;history.replaceState(history.state,'','#'+encodeURIComponent(id))}if(id&&D.by[id]){if(cur!==id||!v||!v.open)show(id)}else if(v&&v.open)hide()};addEventListener('popstate',sync);addEventListener('hashchange',sync);sync();
  }
