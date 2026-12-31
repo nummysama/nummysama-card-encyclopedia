@@ -1,0 +1,1 @@
+QW("oy",{"oya":"wlj.tf1","oyaji":"idv.4.v-3.m-2.8.h-3.s-2.b","oyajitchi":"1j83.q","oyako":"tiq.x6f","oyama":"16ex.bd1","oyanagi":"rim","oyari":"1gvu","oyayubi":"16ey","oyobi":"1nek-2"})

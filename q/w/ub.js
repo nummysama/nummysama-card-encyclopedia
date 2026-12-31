@@ -1,0 +1,1 @@
+QW("ub",{"ubiquitous":"11x4","ubuyashiki":"5hm"})

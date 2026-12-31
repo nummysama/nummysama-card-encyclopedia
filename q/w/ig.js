@@ -1,0 +1,1 @@
+QW("ig",{"iga":"quz.5pl.l70-2","igamon":"61q","igarashi":"1q9-2.yq.sdo.1gt.rht","igawa":"1nur-5","igglybuff":"17d9.4i.bo","iggy":"r7m.2a.23.3o.1u.2x.r47.z","ignihyde":"1kk2.1w.p","ignited":"l31.o.12.4.1l-2.5.28k.2h","ignorance":"1325.gf9","igo":"1gok","igomas":"1lk4","iguchi":"1qoc-3","iguion":"h55","iguro":"5i9.p.s"})

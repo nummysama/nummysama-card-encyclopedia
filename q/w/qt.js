@@ -1,0 +1,1 @@
+QW("qt",{"qtaro":"rdn.qgl","qtarokujo":"rdn"})

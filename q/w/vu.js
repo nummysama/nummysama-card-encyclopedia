@@ -1,0 +1,1 @@
+QW("vu",{"vulcan":"1ead.1q","vulcanus":"66o","vulpix":"16od-2.7q.8y.97.3p.e9"})
