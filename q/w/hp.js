@@ -1,1 +1,1 @@
-QW("hp",{"hp":"r4l","hp20":"3qg","hp600":"3q7"})
+QW("hp",{"hp":"vmd","hp20":"3yz","hp600":"3yq","hps":"tfo-i"})

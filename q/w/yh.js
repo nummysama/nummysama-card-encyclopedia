@@ -1,1 +1,1 @@
-QW("yh",{"yhwach":"1x9"})
+QW("yh",{"yhwach":"22r"})

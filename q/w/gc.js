@@ -1,1 +1,1 @@
-QW("gc",{"gcp1":"bwa.yf.1q","gcp2":"bwb","gcp3":"cew.fu.6y","gcp4":"bwc.il.hj","gcp6":"cey","gcp7":"cez"})
+QW("gc",{"gcp1":"c6q.yf.1q","gcp2":"c6r","gcp3":"cpc.fu.6y","gcp4":"c6s.il.hj","gcp6":"cpe","gcp7":"cpf"})

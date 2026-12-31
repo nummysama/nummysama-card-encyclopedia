@@ -1,1 +1,1 @@
-QW("rm",{"rmm1":"w8w-16","rmm2":"wa2-16","rmm3":"wb8-16","rmo1":"vvw-16","rmo2":"vx2-16","rmo3":"vy8-16","rmo4":"vze-16","rmo5":"w0k-16","rmo6":"w1q-16","rmx1":"w2w-16","rmx2":"w42-16","rmx3":"w58-16","rmx4":"w6e-2i"})
+QW("rm",{"rmm1":"10x1-16","rmm2":"10y7-16","rmm3":"10zd-16","rmo1":"10k1-16","rmo2":"10l7-16","rmo3":"10md-16","rmo4":"10nj-16","rmo5":"10op-16","rmo6":"10pv-16","rms":"qth.2-2.1b.78.7e.2.jy","rmsn":"qut","rmw":"tg6-i","rmx1":"10r1-16","rmx2":"10s7-16","rmx3":"10td-16","rmx4":"10uj-2i"})

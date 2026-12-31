@@ -1,1 +1,1 @@
-QW("tx",{"txr":"1kpg"})
+QW("tx",{"txr":"1qdx"})

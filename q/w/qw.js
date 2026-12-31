@@ -1,1 +1,1 @@
-QW("qw",{"qwaser":"19f5","qwilfish":"17me"})
+QW("qw",{"qwaser":"1egw","qwilfish":"1cnv"})

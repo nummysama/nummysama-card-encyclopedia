@@ -1,1 +1,1 @@
-QW("jk",{"jkam1":"tal-16","jkin1":"t51-16","jkin2":"t67-16","jkt48":"1n77"})
+QW("jk",{"jkam1":"xyq-16","jkin1":"xt6-16","jkin2":"xuc-16","jkt48":"1t5u"})

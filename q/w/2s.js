@@ -1,1 +1,1 @@
-QW("2s",{"2stroke":"16ew"})
+QW("2s",{"2stroke":"1bfv"})

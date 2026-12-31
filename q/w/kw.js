@@ -1,1 +1,1 @@
-QW("kw",{"kwang":"t1m-3"})
+QW("kw",{"kwang":"xpr-3","kwaran":"rja"})

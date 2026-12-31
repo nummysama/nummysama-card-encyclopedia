@@ -1,1 +1,1 @@
-QW("pd",{"pdss2":"dge-2"})
+QW("pd",{"pdss2":"dqu-2"})

@@ -1,1 +1,1 @@
-QW("pn",{"pnekomata":"thx-3.5"})
+QW("pn",{"pnekomata":"y62-3.5"})

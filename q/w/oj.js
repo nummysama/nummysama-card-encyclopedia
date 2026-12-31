@@ -1,1 +1,1 @@
-QW("oj",{"ojamajo":"wkr.7qs-l.m-3","oji":"53k.jau.fye.kas","ojikan":"1gqh-2","ojiro":"wpu.38","ojisama":"14ct","ojisan":"su9-e","ojo":"14cu","ojogiwa":"14cv","ojosama":"1gwt","ojousama":"14cw-5"})
+QW("oj",{"ojamajo":"118w.7r1-l.m-3","oji":"5c3.nht.g7a.ll1","ojikan":"1lvs-2","ojiro":"11dz.38","ojisama":"1917","ojisan":"xie-e","ojo":"1918","ojogiwa":"1919","ojosama":"1m29","ojousama":"191a-5"})

@@ -1,1 +1,1 @@
-QW("cz",{"cz":"ip7","czariano":"mud","czn":"ios.g"})
+QW("cz",{"cz":"lk8","czariano":"prx","czn":"ljt.g"})
