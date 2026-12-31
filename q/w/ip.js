@@ -1,1 +1,1 @@
-QW("ip",{"iperun":"1uup","ippai":"h00","ippatsuman":"1rk1","ippei":"3y9.1dgo.8ae-2.1xj.2.59n.4w","ippo":"tsb-3.64p.i4o","ippon":"1wbn-2.11z","ips":"wsr"})
+QW("ip",{"iperun":"1zn9","ippai":"h00","ippatsuman":"1wcl","ippei":"3y9.1i98.8ae-2.1xj.2.59n.4w","ippo":"tsb-3.64p.mx8","ippon":"2147-2.11z","ips":"wsr"})

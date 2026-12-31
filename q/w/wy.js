@@ -1,1 +1,1 @@
-QW("wy",{"wyatt":"qg2.4u","wynaut":"1f65.gs","wyper":"1bol.jg.1v.ke.3p.b.3.a.s.n-2.bd.cn.4","wyrm":"gi9","wyrtoise":"g8x.6g","wyvern":"1mkn.te.19"})
+QW("wy",{"wyatt":"qg2.4u","wynaut":"1f65.gs.1ep.o.1y.j2.qq.cu.i7.3x.iq.gb","wyper":"1bol.jg.1v.ke.3p.b.3.a.s.n-2.bd.cn.4","wyrm":"gi9","wyrtoise":"g8x.6g","wyvern":"1rd7.te.19"})

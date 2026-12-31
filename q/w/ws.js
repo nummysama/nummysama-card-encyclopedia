@@ -1,1 +1,1 @@
-QW("ws",{"ws":"xqa.quu","ws01":"sl7-r","ws1":"1qmo-2","ws2":"1qmq-2","ws4":"1qmr"})
+QW("ws",{"ws":"xqa.vne","ws01":"sl7-r","ws1":"1vf8-2","ws2":"1vfa-2","ws4":"1vfb"})

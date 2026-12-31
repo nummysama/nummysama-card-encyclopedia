@@ -1,1 +1,1 @@
-QW("fx",{"fx":"sme.ikl.gfl.2z.7b0-2","fxa":"rkh.fr"})
+QW("fx",{"fx":"sme.ikl.l85.2z.7b0-2","fxa":"rkh.fr"})

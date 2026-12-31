@@ -1,1 +1,1 @@
-QW("mj",{"mj":"bkz.1h30","mjk01":"xxa-o","mjk02":"xxy-o","mjk03":"xym-2"})
+QW("mj",{"mj":"bkz.1lvk","mjk01":"xxa-o","mjk02":"xxy-o","mjk03":"xym-2"})

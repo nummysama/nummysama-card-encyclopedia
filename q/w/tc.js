@@ -1,1 +1,1 @@
-QW("tc",{"tc2":"szs","tcg":"td2-29","tch":"83j.96.3i.51.mw.aag","tchaikoskaya":"1rs6.5","tcp":"1ysc.gl.6g","tcs2000":"ltm","tcs2003":"1rzk-3.2"})
+QW("tc",{"tc2":"szs","tcg":"td2-29","tch":"83j.96.3i.51.mw.aag","tchaikoskaya":"1wkq.5","tcp":"23kw.gl.6g","tcs2000":"ltm","tcs2003":"1ws4-3.2"})

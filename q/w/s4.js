@@ -1,1 +1,1 @@
-QW("s4",{"s4":"f8f-u.ca8-9.fj-9.nm-6.24-6.24-6.kvy","s40":"iqt","s41":"iqu","s42":"iqv","s43":"iqw","s44":"iqx","s45":"iqy","s46":"iqz","s47":"ir0","s48":"ir1","s49":"ir2"})
+QW("s4",{"s4":"f8f-u.ca8-9.fj-9.nm-6.24-6.24-6.kvy","s40":"iqt.10co.1jp","s41":"iqu.10co","s42":"iqv.10co","s43":"iqw.10co","s44":"iqx.10co","s45":"iqy.10co","s46":"iqz.10co","s47":"ir0.10co","s48":"ir1.10co","s49":"ir2.10co"})

@@ -1,1 +1,1 @@
-QW("tk",{"tk1":"1sdq-z","tk2":"1sep-z","tk3":"1sfo-z","tks1":"1s18-4","tks2":"1s1c-4","tks3":"1s1g-4","tkw":"3zr-r"})
+QW("tk",{"tk1":"1x6a-z","tk2":"1x79-z","tk3":"1x88-z","tks1":"1wts-4","tks2":"1wtw-4","tks3":"1wu0-4","tkw":"3zr-r"})

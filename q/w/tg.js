@@ -1,1 +1,1 @@
-QW("tg",{"tgd":"xoo","tgl":"1kib","tgs2002":"1rzi","tgs2003":"1qdv.1ls.2-2"})
+QW("tg",{"tgd":"xoo","tgl":"1pav","tgs2002":"1ws2","tgs2003":"1v6f.1ls.2-2"})

@@ -1,1 +1,1 @@
-QW("sg",{"sg":"xa2.fd","sg1":"1ipa-16","sg2":"1iqg-16","sg3":"1irm-16","sg4":"1iss-1a","sg5":"1iu2-1a","sg6":"1ivc-1a","sg7":"1iwm-16","sgt":"1omh-2"})
+QW("sg",{"sg":"xa2.fd","sg1":"1nhu-16","sg2":"1nj0-16","sg3":"1nk6-16","sg4":"1nlc-1a","sg5":"1nmm-1a","sg6":"1nnw-1a","sg7":"1np6-16","sgt":"1tf1-2"})

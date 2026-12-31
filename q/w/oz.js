@@ -1,1 +1,1 @@
-QW("oz",{"oz":"5kl.27g.jtc-3.73-4.3.8k.3.a4.lr2","ozaki":"1xx3.1ux-8","ozawa":"1xc8.3u","ozma":"10tl.2i.q","ozmas":"10tz.2i.2k","ozono":"1x1h.174.kw","ozora":"3o.u.d.9.3.2.38k.x.1f8y","ozotto":"d0c.7s.nw.p.t.v.t.8y","ozwald":"1n3d.15"})
+QW("oz",{"oz":"5kl.27g.jtc-3.73-4.3.8k.3.a4.lr2","ozaki":"22pn.1ux-8","ozawa":"224s.3u","ozma":"10tl.2i.q","ozmas":"10tz.2i.2k","ozono":"21u1.174.kw","ozora":"3o.u.d.9.3.2.38k.x.1k1i","ozotto":"d0c.7s.nw.p.t.v.t.8y","ozwald":"1rvx.15"})

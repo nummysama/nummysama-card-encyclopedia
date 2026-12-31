@@ -1,1 +1,1 @@
-QW("zy",{"zygote":"npo","zyu":"1qyq","zyuranger":"1qyi-o","zyutei":"1qz5"})
+QW("zy",{"zygote":"npo","zyu":"1vra","zyuranger":"1vr2-o","zyutei":"1vrp"})

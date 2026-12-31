@@ -1,1 +1,1 @@
-QW("py",{"pyhyoro":"1h2u-2","pyocomon":"6or","pyonpyon":"7rk.19bc","pyramid":"h3f.1d2t","pyramider":"1r68.2","pyramids":"1u6d","pyro":"1enm","pyron":"gb.f","pythagoras":"1d5v.j2","python":"1e4b","pyu":"1dxu","pyunma":"5ix.9","pyupyu":"1sxn"})
+QW("py",{"pyhyoro":"1lve-2","pyocomon":"6or","pyonpyon":"7rk.1e3w","pyramid":"h3f.1hvd","pyramider":"1vys.2","pyramids":"1yyx","pyro":"1enm","pyron":"gb.f","pythagoras":"1d5v.j2","python":"1e4b","pyu":"1dxu","pyunma":"5ix.9","pyupyu":"1xq7"})

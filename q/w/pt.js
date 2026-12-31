@@ -1,1 +1,1 @@
-QW("pt",{"pt":"1cmd-5","ptera":"1qym.4f","pteranodon":"1qys","pteranomon":"6yi","ptolemaios":"ow5.3n","ptolemy":"rim.t5q","ptooey":"2tu.5kc.5s","ptooie":"1qj5"})
+QW("pt",{"pt":"1cmd-5","ptera":"1vr6.4f","pteranodon":"1vrc","pteranomon":"6yi","ptolemaios":"ow5.3n","ptolemy":"rim.xya","ptooey":"2tu.5kc.5s","ptooie":"1vbp"})
